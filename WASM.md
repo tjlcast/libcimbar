@@ -1,3 +1,5 @@
+Windows 本地构建的已验证流程（含 Emscripten 5 / OpenCV 4.12 兼容处理与仓库内脚本）：[中文构建手册](BUILDING.zh-CN.md)。
+
 ## Demo encoder
 
 [cimbar.org](https://cimbar.org)

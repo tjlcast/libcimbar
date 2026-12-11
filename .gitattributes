@@ -1,2 +1,3 @@
 *.h linguist-language=C++
 LICENSE text eol=lf
+scripts/*.sh text eol=lf

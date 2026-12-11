@@ -3,6 +3,8 @@
 
 ## libcimbar: Color Icon Matrix Barcodes
 
+Windows HTML build guide (中文，含本地验证流程): [BUILDING.zh-CN.md](BUILDING.zh-CN.md).
+
 Behold: an experimental barcode format for air-gapped data transfer.
 
 It can sustain speeds of 850 kilobits/s (~106 KB/s) using just a computer monitor and a smartphone camera!
